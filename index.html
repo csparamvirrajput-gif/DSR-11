@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DSR Wealth Advisory</title>
+  <link rel="icon" href="assets/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <img src="assets/logo.svg" alt="DSR Logo" class="logo" />
+      <div class="brand-text">
+        <div class="brand-title">DSR Wealth Advisory</div>
+        <div class="brand-sub">Boardroom‑grade discipline for family wealth</div>
+      </div>
+    </div>
+    <nav class="nav">
+      <a href="#about">About</a>
+      <a href="#why">Why DSR</a>
+      <a href="#offerings">Offerings</a>
+      <a href="#calculators">Calculators</a>
+      <a href="#promoter">Promoter</a>
+      <a href="#contact">Contact</a>
+      <a href="#contact" class="cta">Book 15‑min</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about" class="section about">
+      <div class="about-grid">
+        <div>
+          <h1>About Us — DSR Wealth Advisory</h1>
+          <p>
+            DSR Wealth Advisory is a process‑driven wealth partner for entrepreneurs, affluent families, senior
+            corporate executives, and other high‑achieving professionals. We help clients build and manage diversified
+            portfolios through clear goal‑mapping, strategic asset allocation, and disciplined review processes. Every
+            plan is executed with governance‑led precision, transparent reporting, and structured follow‑ups — so your
+            wealth is managed with the same rigour as a high‑performing enterprise.
+          </p>
+        </div>
+        <figure>
+          <img src="assets/boardroom.svg" alt="Boardroom‑style reviews" />
+          <figcaption>Boardroom‑style reviews, documented actions.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="why" class="section">
+      <div class="section-tag">Why DSR Wealth Advisory</div>
+      <h2 class="section-title">Ever wondered how promoters and big corporates manage their money?</h2>
+      <p class="muted">
+        We bring the same governance‑grade discipline to your family’s wealth — clear policy, documented allocation,
+        risk controls, and board‑style reviews.
+      </p>
+
+      <div class="accordion">
+        <details open>
+          <summary><span>Policy before product</span></summary>
+          <p>We write a Family Investment Policy Statement (IPS): goals, liquidity, risk bands, rebalancing rules.
+             Product choices follow the policy — not the other way around.</p>
+        </details>
+        <details>
+          <summary><span>Quarterly board‑style reviews</span></summary>
+          <p>A structured review pack: holdings, XIRR, asset‑mix drift, overlap, risk flags, and a written action list
+             after every meeting.</p>
+        </details>
+        <details>
+          <summary><span>Custody clarity & transparency</span></summary>
+          <p>Your money never enters our account. Transactions happen directly with SEBI‑regulated intermediaries
+             (AMCs/PMS/AIF custodians). We enable CAS/RTA logins, show ARN/EUIN on orders, and share a simple commission
+             disclosure.</p>
+        </details>
+        <details>
+          <summary><span>Multi‑asset access with documented suitability</span></summary>
+          <p>MF core, curated PMS/AIF, bonds, and global — only when suitable, and each inclusion comes with a one‑page
+             suitability note.</p>
+        </details>
+        <details>
+          <summary><span>Tax‑aware execution</span></summary>
+          <p>Exit‑load maps, capital‑gains awareness, and rebalancing windows — planned with your CA where required.</p>
+        </details>
+        <details>
+          <summary><span>Privacy by design</span></summary>
+          <p>Private, by‑appointment reviews; encrypted devices; no paper left behind; written data‑privacy SOP.</p>
+        </details>
+      </div>
+    </section>
+
+    <section id="offerings" class="section">
+      <h2>Offerings</h2>
+      <div class="cards">
+        <article class="card">
+          <img src="assets/logo.svg" class="miniart" alt="" />
+          <h3>Mutual Fund Portfolios (Core)</h3>
+          <button class="ghost" data-more="mf">Read more</button>
+          <div class="more" id="more-mf">
+            Research‑led MF portfolios aligned to IPS bands with rebalancing rules, consolidated reporting, and
+            watch‑list triggers.
+          </div>
+        </article>
+        <article class="card">
+          <img src="assets/logo.svg" class="miniart" alt="" />
+          <h3>PMS / AIF (Curated)</h3>
+          <button class="ghost" data-more="pms">Read more</button>
+          <div class="more" id="more-pms">
+            Access when suitable to objectives and risk profile, each with a one‑page suitability note & ongoing
+            oversight.
+          </div>
+        </article>
+        <article class="card">
+          <img src="assets/logo.svg" class="miniart" alt="" />
+          <h3>Bonds & Regulated Products</h3>
+          <button class="ghost" data-more="bonds">Read more</button>
+          <div class="more" id="more-bonds">
+            Government and high‑quality corporate debt, deposits and other fixed‑income exposures to complete the
+            allocation map.
+          </div>
+        </article>
+        <article class="card">
+          <img src="assets/logo.svg" class="miniart" alt="" />
+          <h3>Global Exposure</h3>
+          <button class="ghost" data-more="global">Read more</button>
+          <div class="more" id="more-global">
+            Measured international diversification consistent with IPS constraints and tax considerations.
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="calculators" class="section">
+      <h2>Calculators</h2>
+
+      <div class="tabs">
+        <button class="tab active" data-tab="goal">Goal → SIP</button>
+        <button class="tab" data-tab="sip">SIP</button>
+        <button class="tab" data-tab="lump">Lumpsum</button>
+      </div>
+
+      <div class="calc-panels">
+        <!-- Goal to SIP -->
+        <div class="calc-panel active" id="panel-goal">
+          <div class="calc-grid">
+            <div>
+              <label class="label">Target Amount</label>
+              <input id="goalTargetInput" class="input" type="number" min="10000000" max="250000000"
+                     value="50000000" step="100000" />
+              <div class="help">Range: ₹1,00,00,000 → ₹25,00,00,000</div>
+              <input id="goalTarget" class="range" type="range" min="10000000" max="250000000" value="50000000" step="100000"/>
+
+              <label class="label">Time Horizon (years)</label>
+              <input id="goalYears" class="range" type="range" min="1" max="30" value="10" />
+              <div class="help"><span id="goalYearsVal">10</span> years</div>
+
+              <label class="label">Expected Return (p.a.)</label>
+              <input id="goalRate" class="range" type="range" min="6" max="18" value="12" />
+              <div class="help"><span id="goalRateVal">12</span>%</div>
+            </div>
+
+            <div>
+              <div class="pill-row">
+                <div class="pill">
+                  <div class="pill-label">Required monthly SIP</div>
+                  <div class="pill-value" id="goalSIPVal">—</div>
+                </div>
+                <div class="pill">
+                  <div class="pill-label">Lumpsum needed today</div>
+                  <div class="pill-value" id="goalLumpVal">—</div>
+                </div>
+              </div>
+
+              <div class="calc-chart-wrap">
+                <svg id="goalChart" class="calc-chart" viewBox="0 0 680 300" preserveAspectRatio="none"
+                     role="img" aria-label="Goal projection chart"></svg>
+                <span class="axis-title axis-title-y">Amount (₹)</span>
+                <span class="axis-title axis-title-x">Years</span>
+              </div>
+              <div class="disclaimer">Illustration only. Past performance is not indicative of future results.</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SIP -->
+        <div class="calc-panel" id="panel-sip">
+          <div class="calc-grid">
+            <div>
+              <label class="label">Monthly SIP amount</label>
+              <input id="sipAmt" class="input" type="number" min="10000" max="1000000" value="50000" step="1000" />
+              <div class="help">Range: ₹10,000 → ₹10,00,000</div>
+              <input id="sipAmtRange" class="range" type="range" min="10000" max="1000000" value="50000" step="1000" />
+
+              <label class="label">Time Horizon (years)</label>
+              <input id="sipYears" class="range" type="range" min="1" max="30" value="10" />
+              <div class="help"><span id="sipYearsVal">10</span> years</div>
+
+              <label class="label">Expected Return (p.a.)</label>
+              <input id="sipRate" class="range" type="range" min="6" max="18" value="12" />
+              <div class="help"><span id="sipRateVal">12</span>%</div>
+            </div>
+            <div>
+              <div class="pill-row">
+                <div class="pill">
+                  <div class="pill-label">Estimated Value</div>
+                  <div class="pill-value" id="sipFuture">—</div>
+                </div>
+              </div>
+              <div class="calc-chart-wrap">
+                <svg id="sipChart" class="calc-chart" viewBox="0 0 680 300" preserveAspectRatio="none"></svg>
+                <span class="axis-title axis-title-y">Amount (₹)</span>
+                <span class="axis-title axis-title-x">Years</span>
+              </div>
+              <div class="disclaimer">Illustration only. Past performance is not indicative of future results.</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Lumpsum -->
+        <div class="calc-panel" id="panel-lump">
+          <div class="calc-grid">
+            <div>
+              <label class="label">Lumpsum amount</label>
+              <input id="lumpAmt" class="input" type="number" min="100000" max="50000000" value="1000000" step="100000" />
+              <div class="help">Range: ₹1,00,000 → ₹5,00,00,000</div>
+              <input id="lumpAmtRange" class="range" type="range" min="100000" max="50000000" value="1000000" step="100000" />
+
+              <label class="label">Time Horizon (years)</label>
+              <input id="lumpYears" class="range" type="range" min="1" max="30" value="10" />
+              <div class="help"><span id="lumpYearsVal">10</span> years</div>
+
+              <label class="label">Expected Return (p.a.)</label>
+              <input id="lumpRate" class="range" type="range" min="6" max="18" value="12" />
+              <div class="help"><span id="lumpRateVal">12</span>%</div>
+            </div>
+            <div>
+              <div class="pill-row">
+                <div class="pill">
+                  <div class="pill-label">Estimated Value</div>
+                  <div class="pill-value" id="lumpFuture">—</div>
+                </div>
+              </div>
+              <div class="calc-chart-wrap">
+                <svg id="lumpChart" class="calc-chart" viewBox="0 0 680 300" preserveAspectRatio="none"></svg>
+                <span class="axis-title axis-title-y">Amount (₹)</span>
+                <span class="axis-title axis-title-x">Years</span>
+              </div>
+              <div class="disclaimer">Illustration only. Past performance is not indicative of future results.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="promoter" class="section">
+      <h2>About the Promoter</h2>
+      <div class="promo">
+        <img src="assets/promoter.svg" class="avatar" alt="Promoter portrait"/>
+        <div>
+          <h3>Paramvir Rajput — CWM® (Chartered Wealth Manager®), Company Secretary (CS)</h3>
+          <p>10+ years across investment, wealth management, corporate governance, investor relations and compliance,
+             including senior roles with Trident Limited and the Vardhman Group. This background brings boardroom‑grade
+             discipline and strategic insight to personal wealth management.</p>
+          <details>
+            <summary>Why a CWM® matters</summary>
+            <p>Chartered Wealth Managers are trained in portfolio architecture, risk alignment, and behaviour —
+               ensuring policy‑first decisions and disciplined reviews rather than product‑led selection.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Book a 15‑minute consult</h2>
+      <form class="contact" action="https://formspree.io/f/mayzvgdq" method="POST">
+        <div class="form-row">
+          <label>Your Full Name
+            <input name="name" required />
+          </label>
+          <label>City
+            <input name="city" />
+          </label>
+        </div>
+        <div class="form-row">
+          <label>Phone Number
+            <input name="phone" required />
+          </label>
+          <label>E‑mail Address
+            <input type="email" name="email" required />
+          </label>
+        </div>
+        <label>Mention your requirement in detail
+          <textarea name="message" rows="4"></textarea>
+        </label>
+        <button class="cta">Submit</button>
+        <div class="disclaimer tiny">Leads will be delivered to: csparamvirrajput@gmail.com</div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    © DSR Wealth Advisory — Private Wealth for Affluent Families
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
